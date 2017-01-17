@@ -1,4 +1,4 @@
-Welcome to the LINKS C-Sharp wiki!
+Welcome to the LINKS' C-Sharp wiki!
 
 
 The most simple project is called LSamplePluginWPF-Blank, to test it do as follows:
